@@ -27,6 +27,6 @@ Interactive sales dashboard built in [Power BI ] to track revenue,Total sales , 
 - **Cleaning & Prep:** Handled nulls, standardized dates/currencies, removed duplicates, built Pivot Tables / Power Query / DAX measures.
 
 ## How to Use
-1. Clone or download the repository.
-2. Open https://github.com/Vivekmadiwal/Sales-Dashboard/blob/main/Screenshot%202026-12-15%20182219.png
+1. Clone or download the repository.ob/mai
+2. Open https://github.com/Vivekmadiwal/Sales-Dashboard/blob/main/Snapshot%20of%20the%20Dashboard.png
 3. Refresh connections if needed and use the top slicers to filter.
